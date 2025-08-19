@@ -8,9 +8,72 @@ body {
   --ams-icon-line-height: 1lh;
   --ams-icon-font-size: 1em;
 }
+
+.icon-list {
+  margin-inline-start: 2em;
+}
+.nl-icon-before,
+.nl-icon-after {
+  list-style-type: none;
+  --nl-icon-margin: 1ch;
+}
+.rect-icon {
+  --nl-icon-image: url("rect.svg");
+}
+.circle-icon {
+  --nl-icon-image: url("circle.svg");
+}
+.github-icon {
+  --nl-icon-image: url("github.svg");
+}
+.tabler-icon-chevron-right-icon {
+  --nl-icon-image: url("tabler-icon-chevron-right.svg");
+}
+.nl-icon-before::before,
+.nl-icon-after::after {
+  /* --nl-icon-image: url("#tabler-icon-chevron-right"); */
+  /* --nl-icon-image: url("tabler-icon-chevron-right.svg"); */
+  /* --nl-icon-block-size: 1em;
+  --nl-icon-inline-size: 1em; */
+  content: "";
+  /* background-color: currentColor; */
+  background-color: currentColor !important;
+  /* color: white !important; */
+  -webkit-mask-image: var(--nl-icon-image);
+  mask-image: var(--nl-icon-image);
+  -webkit-mask-position: center center;
+  mask-position: center center;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: 100%;
+  mask-size: 100%;
+  margin-inline-start: calc(
+    -1 * (var(--nl-icon-inline-size) + var(--nl-icon-margin, 0))
+  );
+  margin-inline-end: var(--nl-icon-margin, 0);
+
+  align-items: center;
+  block-size: var(--nl-icon-block-size, var(--_nl-icon-block-size));
+  color: var(--nl-icon-color, currentcolor);
+  display: inline-flex;
+  font-size: var(--nl-icon-font-size, 1em);
+  inline-size: var(--nl-icon-inline-size, var(--_nl-icon-inline-size));
+  inset-block-start: var(--nl-icon-inset-block-start, 0);
+  justify-content: center;
+  min-block-size: var(--nl-icon-block-size, var(--_nl-icon-block-size));
+  min-inline-size: var(--nl-icon-inline-size, var(--_nl-icon-inline-size));
+  pointer-events: none;
+  position: relative;
+  vertical-align: middle;
+}
+
 .nl-icon--text {
   font-size: var(--nl-icon-block-size);
 }
+.nl-icon--baseline {
+  --nl-icon-inset-block-start: calc(-0.5 * (1cap - 1ex));
+}
+
 .nl-icon--size-ex {
   inset-block-start: 0 !important;
   --nl-icon-block-size: 1ex;

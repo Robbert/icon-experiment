@@ -11,25 +11,38 @@
     </style>
   </head>
   <body class="palette-1">
+    <!-- https://maketypework.com/web-typography-baseline-grids-made-easy/ -->
     <div style="display: none">
       <svg viewBox="0 0 32 32" id="rect">
         <rect fill="currentColor" x="0" y="0" width="32" height="32"></rect>
       </svg>
+      <svg viewBox="0 0 32 32" id="circle">
+        <circle fill="currentColor" x="16" y="16" r="16"></circle>
+      </svg>
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        class="tabler-icon tabler-icon-chevron-right"
+        id="tabler-icon-chevron-right"
+      >
+        <path d="M9 6l6 6l-6 6"></path>
+      </svg>
     </div>
     <header>
       <span id="toggle">Toggle Grid</span>
-
       <span id="palette-1" class="active">Palette 1</span>
-
       <span id="palette-2">Palette 2</span>
-
       <span id="palette-3">Palette 3</span>
-
       <span id="palette-4">Palette 4</span>
-
       <span id="palette-5">Palette 5</span>
     </header>
-
     <div class="container">
       <div class="main-col">
         <h1>Lorem ipsum dolor sit&nbsp;amet</h1>
@@ -86,7 +99,7 @@
               focusable="false"
             >
               <use href="#rect" fill="currentColor" /></svg></span
-          >Labore reprehenderit corporis ullam distinctio&nbsp;ex. [2]
+          >Labore reprehenderit corporis ullam distinctio&nbsp;ex. [2rem]
         </p>
         <p class="caption">
           <span class="nl-icon nl-icon--size-3"
@@ -97,7 +110,7 @@
               focusable="false"
             >
               <use href="#rect" fill="currentColor" /></svg></span
-          >Labore reprehenderit corporis ullam distinctio&nbsp;ex. [3]
+          >Labore reprehenderit corporis ullam distinctio&nbsp;ex. [3rem]
         </p>
         <p class="caption">
           <span class="nl-icon nl-icon--size-lh"
@@ -272,6 +285,148 @@
           <li>Unordered list element two</li>
           <li>Unordered list element three</li>
         </ul>
+        <ul class="icon-list">
+          <li class="rect-icon nl-icon-before nl-icon--size-ic">
+            <span>안녕하세요 세상</span>
+          </li>
+          <li class="rect-icon nl-icon-before nl-icon--size-ex">
+            <span>Hello world</span>
+          </li>
+          <li class="rect-icon nl-icon-before nl-icon--size-cap">
+            <span>Hello world</span>
+          </li>
+          <li class="rect-icon nl-icon-before nl-icon--size-em">
+            <span>Hello world</span>
+          </li>
+        </ul>
+        <ul class="icon-list">
+          <li class="circle-icon nl-icon-before nl-icon--size-ic">
+            <span>안녕하세요 세상</span>
+          </li>
+          <li class="circle-icon nl-icon-before nl-icon--size-ex">
+            <span>Hello world</span>
+          </li>
+          <li class="circle-icon nl-icon-before nl-icon--size-cap">
+            <span>Hello world</span>
+          </li>
+          <li class="circle-icon nl-icon-before nl-icon--size-em">
+            <span>Hello world</span>
+          </li>
+        </ul>
+        <ul class="icon-list">
+          <li
+            class="tabler-icon-chevron-right-icon nl-icon-before nl-icon--size-ic"
+          >
+            <span>안녕하세요 세상</span>
+          </li>
+          <li
+            class="tabler-icon-chevron-right-icon nl-icon-before nl-icon--size-ex"
+          >
+            <span>Hello world</span>
+          </li>
+          <li
+            class="tabler-icon-chevron-right-icon nl-icon-before nl-icon--size-cap"
+          >
+            <span>Hello world</span>
+          </li>
+          <li
+            class="tabler-icon-chevron-right-icon nl-icon-before nl-icon--size-em"
+          >
+            <span>Hello world</span>
+          </li>
+        </ul>
+        <ul class="icon-list">
+          <li class="github-icon nl-icon-before nl-icon--size-ic">
+            <span>안녕하세요 세상</span>
+          </li>
+          <li class="github-icon nl-icon-before nl-icon--size-ex">
+            <span>Hello world</span>
+          </li>
+          <li class="github-icon nl-icon-before nl-icon--size-cap">
+            <span>Hello world</span>
+          </li>
+          <li class="github-icon nl-icon-before nl-icon--size-em">
+            <span>Hello world</span>
+          </li>
+        </ul>
+        <p>
+          <a href="#"
+            ><span class="nl-icon nl-icon--size-ic"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 32 32"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <use href="#rect" fill="currentColor" /></svg></span
+            >신체의 작업은 어떤 구별 때문에 비판을 받아 왔습니다 [ic]</a
+          >
+        </p>
+        <div>
+          <button type="button"
+            ><span class="nl-icon nl-icon--size-ic"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 32 32"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <use href="#rect" fill="currentColor" /></svg></span
+            >신체의 작업은 어떤 구별 때문에 비판을 받아 왔습니다 [ic]</a
+          >
+        </div>
+        <div>
+          <button type="button"
+            ><span class="nl-icon nl-icon--size-ex"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 32 32"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <use href="#rect" fill="currentColor" /></svg></span
+            >Hello World [ex]</a
+          >
+        </div>
+        <div>
+          <button type="button"
+            ><span class="nl-icon nl-icon--size-em"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 32 32"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <use href="#rect" fill="currentColor" /></svg></span
+            >Hello World [em]</a
+          >
+        </div>
+        <div>
+          <button type="button"
+            ><span class="nl-icon nl-icon--size-lh"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 32 32"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <use href="#rect" fill="currentColor" /></svg></span
+            >Hello World [lh]</a
+          >
+        </div>
+        <div>
+          <button type="button" disabled
+            ><span class="nl-icon nl-icon--size-ic"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 32 32"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <use href="#rect" fill="currentColor" /></svg></span
+            >신체의 작업은 어떤 구별 때문에 비판을 받아 왔습니다 [ic]</a
+          >
+        </div>
       </div>
     </div>
   </body>
